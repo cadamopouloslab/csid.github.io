@@ -1,3 +1,2 @@
-15 December 2026
 CSiD Lab launches its website
-Our new website brings together our research on cancer cell signaling, drug resistance and the tumor microenvironment. We’ll share publications, talks and lab announcements here.
+Our new website highlights our research on cell signaling in disease, with a focus on the RAS/MAPK pathway. We’ll share our latest publications, talks and lab announcements here.
